@@ -1,0 +1,127 @@
+{
+  "sumber": "Hasil_XGBoost_Pontianak.xlsx (Google Colab)",
+  "pembagian": {
+    "data_awal": 72,
+    "setelah_feature_engineering": 66,
+    "training": 54,
+    "testing": 12,
+    "periode_training": "Juli 2021 - Desember 2025",
+    "periode_testing": "Januari 2026 - Desember 2026"
+  },
+  "metrik_testing": {
+    "mae": 817.4102376302084,
+    "rmse": 958.8699136778629,
+    "mape": 5.586144602955225
+  },
+  "metrik_naive": {
+    "mae": 125.0,
+    "rmse": 171.99806200458576,
+    "mape": 0.8653925476651491
+  },
+  "tabel_testing": [
+    {
+      "bulan": "Januari 2026",
+      "aktual": 14250.0,
+      "prediksi": 14157.5712890625,
+      "selisih": 92.4287109375,
+      "error_persen": 0.6486225328947368
+    },
+    {
+      "bulan": "Februari 2026",
+      "aktual": 14000.0,
+      "prediksi": 13700.7509765625,
+      "selisih": 299.2490234375,
+      "error_persen": 2.137493024553571
+    },
+    {
+      "bulan": "Maret 2026",
+      "aktual": 14000.0,
+      "prediksi": 13821.0634765625,
+      "selisih": 178.9365234375,
+      "error_persen": 1.278118024553571
+    },
+    {
+      "bulan": "April 2026",
+      "aktual": 14250.0,
+      "prediksi": 14266.7255859375,
+      "selisih": -16.7255859375,
+      "error_persen": 0.1173725328947369
+    },
+    {
+      "bulan": "Mei 2026",
+      "aktual": 14500.0,
+      "prediksi": 13506.6484375,
+      "selisih": 993.3515625,
+      "error_persen": 6.850700431034483
+    },
+    {
+      "bulan": "Juni 2026",
+      "aktual": 14500.0,
+      "prediksi": 13132.8701171875,
+      "selisih": 1367.1298828125,
+      "error_persen": 9.428481950431035
+    },
+    {
+      "bulan": "Juli 2026",
+      "aktual": 14500.0,
+      "prediksi": 13114.4658203125,
+      "selisih": 1385.5341796875,
+      "error_persen": 9.555408135775863
+    },
+    {
+      "bulan": "Agustus 2026",
+      "aktual": 14500.0,
+      "prediksi": 13681.0224609375,
+      "selisih": 818.9775390625,
+      "error_persen": 5.648120959051725
+    },
+    {
+      "bulan": "September 2026",
+      "aktual": 14750.0,
+      "prediksi": 13681.2099609375,
+      "selisih": 1068.7900390625,
+      "error_persen": 7.246034163135594
+    },
+    {
+      "bulan": "Oktober 2026",
+      "aktual": 14800.0,
+      "prediksi": 13631.6708984375,
+      "selisih": 1168.3291015625,
+      "error_persen": 7.894115551097973
+    },
+    {
+      "bulan": "November 2026",
+      "aktual": 14800.0,
+      "prediksi": 13695.9580078125,
+      "selisih": 1104.0419921875,
+      "error_persen": 7.459743190456081
+    },
+    {
+      "bulan": "Desember 2026",
+      "aktual": 15000.0,
+      "prediksi": 13684.5712890625,
+      "selisih": 1315.4287109375,
+      "error_persen": 8.769524739583332
+    }
+  ],
+  "model_final": {
+    "jumlah_baris_latih": 66,
+    "periode_latih": "Juli 2021 - Desember 2026",
+    "prediksi_referensi": 14283.625,
+    "bulan_referensi": "Januari 2027"
+  },
+  "parameter": {
+    "objective": "reg:squarederror",
+    "n_estimators": 300.0,
+    "learning_rate": 0.05,
+    "max_depth": 3.0,
+    "min_child_weight": 2.0,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "gamma": 0.0,
+    "random_state": 42.0,
+    "tree_method": "exact"
+  }
+}
